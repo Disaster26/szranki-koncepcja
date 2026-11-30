@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://szranki.com.pl/sitemap.xml
